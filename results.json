@@ -1,0 +1,62 @@
+{
+  "synthetic": true,
+  "tenants": 20,
+  "requests": 10000,
+  "completed": 10000,
+  "errors": 0,
+  "error_rate": 0.0,
+  "elapsed_s": 1.322,
+  "throughput_req_per_s": 7563.4,
+  "latency_ms": {
+    "p50": 1.02,
+    "p95": 1.66,
+    "p99": 1.95
+  },
+  "queue_delay_ms": {
+    "count": 10000,
+    "p50": 0.66,
+    "p95": 1.27,
+    "p99": 1.51
+  },
+  "per_tenant_completed": {
+    "tenant-0": 3334,
+    "tenant-1": 351,
+    "tenant-2": 352,
+    "tenant-3": 351,
+    "tenant-4": 351,
+    "tenant-5": 352,
+    "tenant-6": 351,
+    "tenant-7": 350,
+    "tenant-8": 351,
+    "tenant-9": 351,
+    "tenant-10": 350,
+    "tenant-11": 351,
+    "tenant-12": 351,
+    "tenant-13": 350,
+    "tenant-14": 351,
+    "tenant-15": 351,
+    "tenant-16": 350,
+    "tenant-17": 351,
+    "tenant-18": 351,
+    "tenant-19": 350
+  },
+  "jain_fairness_all": 0.3716,
+  "jain_fairness_non_abusive": 1.0,
+  "cache_hits": 0,
+  "model_calls": {
+    "local-small": 0,
+    "local-medium": 10000,
+    "local-large": 0
+  },
+  "fallbacks": 0,
+  "slo": {
+    "target_availability": 0.999,
+    "availability": 1.0,
+    "error_budget_requests": 10.000000000000009,
+    "errors": 0,
+    "total": 10000,
+    "target_p95_ms": 500,
+    "p95_ms": 0.5612830000245594,
+    "slo_met": true
+  }
+}
